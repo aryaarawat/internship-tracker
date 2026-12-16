@@ -126,13 +126,15 @@ def http_json(url, data=None, timeout=60):
 
 def curl_json(url, body=None):
     """Workday rate-limits Python's TLS client, so shell out to curl."""
-    cmd = ["curl", "-s", "--fail", "--max-time", "60", "-H", "Accept: application/json", "-A", "Mozilla/5.0"]
+    cmd = ["curl", "-s", "--max-time", "60", "-w", "\n%{http_code}", "-H", "Accept: application/json", "-A", "Mozilla/5.0"]
     if body is not None:
         cmd += ["-X", "POST", "-H", "Content-Type: application/json", "-d", json.dumps(body)]
     r = subprocess.run(cmd + [url], capture_output=True, text=True)
-    if r.returncode:
-        raise RuntimeError(f"curl exit {r.returncode} for {url}")
-    return json.loads(r.stdout)
+    out, _, code = r.stdout.rpartition("\n")
+    if r.returncode or not code.startswith("2"):
+        snippet = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", out))[:80]
+        raise RuntimeError(f"HTTP {code or '-'} (curl {r.returncode}) {snippet} for {url}")
+    return json.loads(out)
 
 
 def job(title, url, loc, desc=None, **kw):
