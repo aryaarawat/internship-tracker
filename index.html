@@ -37,6 +37,9 @@ header p{margin:0;color:var(--muted);font-size:14px}
 .pill{padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
 .pill.new{background:var(--new-soft);color:var(--new);font-weight:600}
 .pill.flag{background:var(--warn-soft);color:var(--warn)}
+.pill.lean{background:var(--new-soft);color:var(--new);font-weight:600}
+.reach{grid-column:1/-1;font-size:12px;color:var(--muted);display:flex;gap:4px 10px;flex-wrap:wrap}
+.reach a{font-weight:400;color:var(--accent)}
 .pill.gray{background:transparent;border:1px solid var(--line);color:var(--muted)}
 .date{font-size:12px;color:var(--muted);white-space:nowrap;font-family:"JetBrains Mono",monospace}
 table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px}
@@ -75,6 +78,8 @@ footer{margin-top:30px;font-size:12px;color:var(--muted)}
   <div class="controls">
     <input id="q" type="search" placeholder="Search company, title, location…">
     <select id="cat"><option value="">All categories</option></select>
+    <select id="lean"><option value="">ECE + MatSE</option><option value="ECE">ECE-leaning</option><option value="MatSE">MatSE-leaning</option><option value="Both">Both</option></select>
+    <input id="school" type="text" placeholder="Your school (for alumni links)" style="max-width:210px" title="Stored only in this browser">
     <select id="season"><option value="Summer">Summer only</option><option value="">All terms</option></select>
     <label><input type="checkbox" id="showClosed"> Show closed</label>
   </div>
@@ -121,7 +126,9 @@ const ago = iso => {
 
 function renderLive() {
   const q = $("#q").value.toLowerCase(), cat = $("#cat").value, sea = $("#season").value, sc = $("#showClosed").checked;
-  const rows = postings.filter(p => (sc || p.status === "open") && (!cat || p.category === cat) && (!sea || p.season === sea)
+  const ln = $("#lean").value, school = $("#school").value.trim();
+  try { localStorage.setItem("school", school); } catch(e){}
+  const rows = postings.filter(p => (sc || p.status === "open") && (!cat || p.category === cat) && (!sea || p.season === sea) && (!ln || p.lean === ln)
     && (!q || `${p.company} ${p.title} ${p.location}`.toLowerCase().includes(q)))
     .sort((a, b) => (a.status === "closed") - (b.status === "closed") || b.first_seen.localeCompare(a.first_seen) || a.company.localeCompare(b.company));
   $("#list").innerHTML = rows.length ? rows.map(p => {
@@ -129,10 +136,19 @@ function renderLive() {
     return `<div class="card ${p.status}">
       <div><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a><div class="co">${esc(p.company)}${p.source === "SimplifyJobs feed" ? " · via Simplify" : ""}</div></div>
       <div class="date">${p.status === "closed" ? "closed " + ago(p.closed_at) : "found " + ago(p.first_seen)}</div>
-      <div class="meta">${isNew ? '<span class="pill new">NEW</span>' : ""}<span class="pill">${esc(p.category)}</span>
+      <div class="meta">${isNew ? '<span class="pill new">NEW</span>' : ""}<span class="pill">${esc(p.category)}</span>${p.lean ? `<span class="pill lean">${esc(p.lean)}</span>` : ""}${p.matsci ? '<span class="pill gray">lists materials science</span>' : ""}
         <span class="pill gray">${esc(p.season)}</span>${p.location ? `<span class="pill gray">${esc(p.location.slice(0, 60))}</span>` : ""}
-        ${FLAG.test(p.company) ? '<span class="pill flag">likely citizenship/ITAR</span>' : ""}</div></div>`;
+        ${FLAG.test(p.company) ? '<span class="pill flag">likely citizenship/ITAR</span>' : ""}</div>${reach(p, school)}</div>`;
   }).join("") : '<div class="empty">No postings match.</div>';
+}
+
+const li = words => "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(words);
+function reach(p, school) {
+  const o = p.outreach || {}, a = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  const links = [a(p.url, "Posting"), ...(o.linkedin || []).map(l => a(l.url, l.label))];
+  if (school) links.push(a(li(`${p.company.replace(/\s*\(.*\)$/, "")} ${school}`), `${school} alumni`));
+  (o.emails || []).forEach(e => links.push(a("mailto:" + e, e)));
+  return `<div class="reach"><span>Reach out:</span>${links.join("")}</div>`;
 }
 
 const TCOLS = ["company","size","role title","role category","status","fit score","requirements I might not meet","reason"];
@@ -149,7 +165,8 @@ function renderTargets() {
     <td class="hide-sm">${esc(r["requirements I might not meet"])}</td><td class="hide-sm">${esc(r.reason)}</td></tr>`).join("");
 }
 
-["#q","#cat","#season","#showClosed"].forEach(s => $(s).addEventListener("input", renderLive));
+try { $("#school").value = localStorage.getItem("school") || ""; } catch(e){}
+["#q","#cat","#season","#showClosed","#lean","#school"].forEach(s => $(s).addEventListener("input", renderLive));
 ["#tq","#tstatus","#tsize"].forEach(s => $(s).addEventListener("input", renderTargets));
 
 (async () => {
@@ -164,7 +181,7 @@ function renderTargets() {
     $("#s-checked").textContent = d.last_checked ? ago(d.last_checked) : "–";
     [...new Set(postings.map(p => p.category))].sort().forEach(c => $("#cat").insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`));
     const bad = Object.entries(d.boards || {}).filter(([, v]) => !v.ok).map(([k]) => k);
-    $("#foot").textContent = (bad.length ? `Boards that failed on the last check: ${bad.join(", ")}. ` : "") + "Data comes from the companies' own Greenhouse, Lever, Ashby and Workday boards, plus the SimplifyJobs aggregator feed. Only US locations; postings for PhD/Master's students only are filtered out.";
+    $("#foot").textContent = (bad.length ? `Boards that failed on the last check: ${bad.join(", ")}. ` : "") + "Data comes from the companies' own Greenhouse, Lever, Ashby, Workday and Oracle boards, plus the SimplifyJobs aggregator feed. Only US locations; postings for PhD/Master's students only are filtered out.";
   } catch (e) { $("#list").innerHTML = '<div class="empty">Could not load postings yet. The first check may still be running.</div>'; }
   renderLive();
   try {

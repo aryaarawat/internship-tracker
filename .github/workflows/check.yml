@@ -1,7 +1,9 @@
 name: Check job boards
 on:
   schedule:
-    - cron: "*/10 * * * *"   # every 10 min (GitHub's minimum is 5; scheduled runs can lag a few minutes)
+    # Each run polls every 5 minutes for ~55 minutes. GitHub's cron is best-effort (it lags and sometimes skips),
+    # so it fires every 10 minutes: one run is always queued behind the active one, and polling stays continuous.
+    - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       test:
@@ -16,28 +18,39 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check boards and notify Discord
-        id: check
+      - name: Poll boards every 5 minutes and notify Discord
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_USER_ID: ${{ secrets.DISCORD_USER_ID }}
+          SCHOOL: ${{ secrets.SCHOOL }}
           SEND_TEST: ${{ inputs.test }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python tracker/check.py
-      - name: Commit updated data
-        # commit when postings changed, otherwise at most hourly (keeps "last checked" fresh without 144 commits/day)
+          INTERVAL: "300"
+          RUN_FOR: "3300"
         run: |
-          last=$(git log -1 --format=%ct -- data/postings.json 2>/dev/null || echo 0)
-          if [ "${{ steps.check.outputs.changed }}" != "true" ] && [ $(( $(date +%s) - ${last:-0} )) -lt 3500 ]; then
-            echo "No posting changes; skipping commit"; exit 0
-          fi
           git config user.name "tracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/postings.json
-          git diff --cached --quiet || git commit -m "Update postings $(date -u +%FT%TZ)"
-          git pull --rebase -q && git push
+          end=$((SECONDS + RUN_FOR))
+          while :; do
+            start=$SECONDS
+            git pull --rebase --autostash -q || true
+            out="$RUNNER_TEMP/out"; : > "$out"
+            GITHUB_OUTPUT="$out" timeout 900 python tracker/check.py || echo "::warning::check.py failed this round"
+            SEND_TEST=false
+            # commit when postings changed, otherwise at most hourly (keeps "last checked" fresh)
+            last=$(git log -1 --format=%ct -- data/postings.json 2>/dev/null || echo 0)
+            if grep -q "changed=true" "$out" || [ $(( $(date +%s) - ${last:-0} )) -ge 3500 ]; then
+              git add data/postings.json
+              git diff --cached --quiet || git commit -q -m "Update postings $(date -u +%FT%TZ)"
+              for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done
+            fi
+            left=$(( INTERVAL - (SECONDS - start) ))
+            [ $((SECONDS + (left > 0 ? left : 0) + 60)) -lt $end ] || break
+            [ $left -gt 0 ] && sleep $left
+          done
