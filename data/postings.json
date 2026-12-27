@@ -1,462 +1,462 @@
 {
  "boards": {
   "1X": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "ASML": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://asml.wd3.myworkdayjobs.com/wday/cxs",
    "ok": false
   },
   "Aeva": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Altera": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://altera.wd1.myworkdayjobs.com/wday/c",
    "ok": false
   },
   "Ambarella": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Analog Devices": {
-   "checked": "2026-12-27T16:09:00Z",
-   "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://analogdevices.wd1.myworkdayjobs.com",
-   "ok": false
+   "checked": "2026-12-27T16:14:00Z",
+   "error": null,
+   "ok": true
   },
   "Anduril": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Anthropic": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Applied Materials": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://amat.wd1.myworkdayjobs.com/wday/cxs",
    "ok": false
   },
   "Apptronik": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Astera Labs": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Astranis": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Atom Computing": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Axelera": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Baya Systems": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Blue Origin": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://blueorigin.wd5.myworkdayjobs.com/wd",
    "ok": false
   },
   "Cadence": {
-   "checked": "2026-12-27T16:09:00Z",
-   "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://cadence.wd1.myworkdayjobs.com/wday/",
-   "ok": false
+   "checked": "2026-12-27T16:14:00Z",
+   "error": null,
+   "ok": true
   },
   "Cerebras": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Chaos Industries": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Ciena": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://ciena.wd5.myworkdayjobs.com/wday/cx",
    "ok": false
   },
   "Coherent": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "DRW": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Draper": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://draper.wd5.myworkdayjobs.com/wday/c",
    "ok": false
   },
   "Efficient Computer": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Eliyan": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Entegris": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://entegris.wd1.myworkdayjobs.com/wday",
    "ok": false
   },
   "Epirus": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Etched": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Extropic": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Figure": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Formlabs": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Fractile": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "FuriosaAI": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "GlobalFoundries": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://globalfoundries.wd1.myworkdayjobs.c",
    "ok": false
   },
   "Graphcore": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Hermeus": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Hewlett Packard Enterprise": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://hpe.wd5.myworkdayjobs.com/wday/cxs/",
    "ok": false
   },
   "Hudson River Trading": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "IMC": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Intel": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://intel.wd1.myworkdayjobs.com/wday/cx",
    "ok": false
   },
   "IonQ": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Jane Street": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Jump Trading": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "KLA": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://kla.wd1.myworkdayjobs.com/wday/cxs/",
    "ok": false
   },
   "Lambda": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Lattice": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Lightmatter": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Lucid": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Lumentum": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://lumentum.wd5.myworkdayjobs.com/wday",
    "ok": false
   },
   "Marvell": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://marvell.wd1.myworkdayjobs.com/wday/",
    "ok": false
   },
   "MatX": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Microchip": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://microchiphr.wd5.myworkdayjobs.com/w",
    "ok": false
   },
   "Micron": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://micron.wd1.myworkdayjobs.com/wday/c",
    "ok": false
   },
   "Moog": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://moog.wd5.myworkdayjobs.com/wday/cxs",
    "ok": false
   },
   "Motorola Solutions": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://motorolasolutions.wd5.myworkdayjobs",
    "ok": false
   },
   "Muon Space": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "NVIDIA": {
-   "checked": "2026-12-27T16:09:00Z",
-   "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://nvidia.wd5.myworkdayjobs.com/wday/c",
-   "ok": false
+   "checked": "2026-12-27T16:14:00Z",
+   "error": null,
+   "ok": true
   },
   "Neuralink": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Normal Computing": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Northrop Grumman": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://ngc.wd1.myworkdayjobs.com/wday/cxs/",
    "ok": false
   },
   "OpenAI": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Optiver": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Oura": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Planet": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "PsiQuantum": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Quadric": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "RTX": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://globalhr.wd5.myworkdayjobs.com/wday",
    "ok": false
   },
   "Relativity Space": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Rigetti": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Rocket Lab": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "SambaNova": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Saronic": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Schweitzer Engineering Labs": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://selinc.wd1.myworkdayjobs.com/wday/c",
    "ok": false
   },
   "Semtech": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://semtech.wd1.myworkdayjobs.com/wday/",
    "ok": false
   },
   "Silicon Labs": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://silabs.wd1.myworkdayjobs.com/wday/c",
    "ok": false
   },
   "SimplifyJobs feed": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
    "ok": false
   },
   "Skydio": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "SpaceX": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Teledyne FLIR": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://flir.wd1.myworkdayjobs.com/wday/cxs",
    "ok": false
   },
   "Tenstorrent": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Texas Instruments": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "The Aerospace Corporation": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://aero.wd5.myworkdayjobs.com/wday/cxs",
    "ok": false
   },
   "Tokyo Electron": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://tel.wd3.myworkdayjobs.com/wday/cxs/",
    "ok": false
   },
   "Tower Research": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Ursa Major": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Varda": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Viavi": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": "RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://viavisolutions.wd1.myworkdayjobs.co",
    "ok": false
   },
   "Waymo": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Zipline": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "Zoox": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "d-Matrix": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   },
   "onsemi": {
-   "checked": "2026-12-27T16:09:00Z",
+   "checked": "2026-12-27T16:14:00Z",
    "error": null,
    "ok": true
   }
@@ -464,11 +464,8 @@
  "errors": [
   "Etched: HTTPError: HTTP Error 404: Not Found",
   "SimplifyJobs feed: HTTPError: HTTP Error 503: Backend.max_conn reached",
-  "NVIDIA: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://nvidia.wd5.myworkdayjobs.com/wday/c",
   "Marvell: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://marvell.wd1.myworkdayjobs.com/wday/",
   "Intel: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://intel.wd1.myworkdayjobs.com/wday/cx",
-  "Analog Devices: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://analogdevices.wd1.myworkdayjobs.com",
-  "Cadence: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://cadence.wd1.myworkdayjobs.com/wday/",
   "Silicon Labs: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://silabs.wd1.myworkdayjobs.com/wday/c",
   "Micron: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://micron.wd1.myworkdayjobs.com/wday/c",
   "Microchip: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://microchiphr.wd5.myworkdayjobs.com/w",
@@ -494,7 +491,7 @@
   "Entegris: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://entegris.wd1.myworkdayjobs.com/wday",
   "Tokyo Electron: RuntimeError: HTTP 429 (curl 0)  body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: ' for https://tel.wd3.myworkdayjobs.com/wday/cxs/"
  ],
- "last_checked": "2026-12-27T16:09:00Z",
+ "last_checked": "2026-12-27T16:14:00Z",
  "materials_seeded": true,
  "outbox": [],
  "postings": {
@@ -921,7 +918,7 @@
    "company": "Ambarella",
    "first_seen": "2026-11-20T05:12:08Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US Headquarters",
    "matsci": false,
@@ -950,9 +947,9 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-22T22:33:00Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
-   "location": "Chandler, AZ",
+   "location": "US, AZ, Chandler, East Elliot",
    "matsci": false,
    "outreach": {
     "emails": [],
@@ -968,9 +965,9 @@
     ]
    },
    "season": "Summer",
-   "source": "SimplifyJobs feed",
+   "source": "Analog Devices",
    "status": "open",
-   "title": "Design Verification Engineer Intern",
+   "title": "Design Verification Engineering Intern",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1",
    "verified": true
   },
@@ -979,9 +976,9 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-08T04:40:48Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
-   "location": "San Jose, CA; United States",
+   "location": "US, CA, San Jose, Rio Robles",
    "matsci": false,
    "outreach": {
     "emails": [],
@@ -997,7 +994,7 @@
     ]
    },
    "season": "Summer",
-   "source": "SimplifyJobs feed",
+   "source": "Analog Devices",
    "status": "open",
    "title": "Test Engineering Intern",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868",
@@ -1008,7 +1005,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-15T10:57:09Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, MA, Chelmsford, Alpha",
    "matsci": false,
@@ -1037,7 +1034,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-17T16:36:45Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, MA, Chelmsford, Alpha",
    "matsci": true,
@@ -1066,7 +1063,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-17T16:36:45Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "MatSE",
    "location": "2 Locations (US)",
    "matsci": true,
@@ -1109,7 +1106,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-17T16:31:45Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "US, MA, Wilmington",
    "matsci": true,
@@ -1138,7 +1135,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-19T22:43:21Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "3 Locations (US)",
    "matsci": true,
@@ -1167,9 +1164,9 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-10T21:00:18Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
-   "location": "Wilmington, MA; Durham, NC",
+   "location": "2 Locations (US)",
    "matsci": false,
    "outreach": {
     "emails": [],
@@ -1185,7 +1182,7 @@
     ]
    },
    "season": "Summer",
-   "source": "SimplifyJobs feed",
+   "source": "Analog Devices",
    "status": "open",
    "title": "Design Verification Engineer Intern",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966",
@@ -1226,7 +1223,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "2 Locations (US)",
    "matsci": false,
@@ -1255,7 +1252,7 @@
    "company": "Analog Devices",
    "first_seen": "2026-12-19T16:37:01Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T02:39:57Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "US, OR, Beaverton",
    "matsci": true,
@@ -1679,7 +1676,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "matsci": false,
@@ -1743,7 +1740,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
    "matsci": false,
@@ -1775,7 +1772,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Ashville, Ohio, United States; Santa Ana, California, United States",
    "matsci": false,
@@ -1807,7 +1804,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
    "matsci": false,
@@ -1839,7 +1836,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Costa Mesa, California, United States",
    "matsci": false,
@@ -1903,7 +1900,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Costa Mesa, California, United States",
    "matsci": false,
@@ -1935,7 +1932,7 @@
    "company": "Anduril",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
    "matsci": false,
@@ -1996,7 +1993,7 @@
    "company": "Lightmatter",
    "first_seen": "2026-11-19T22:15:20Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Boston, MA",
    "matsci": false,
@@ -2094,7 +2091,7 @@
    "company": "Lightmatter",
    "first_seen": "2026-11-25T05:02:05Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Mountain View, CA",
    "matsci": false,
@@ -2208,7 +2205,7 @@
    "company": "Lightmatter",
    "first_seen": "2026-11-19T22:15:20Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Mountain View, CA",
    "matsci": false,
@@ -2294,7 +2291,7 @@
    "company": "Lightmatter",
    "first_seen": "2026-11-25T05:02:05Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Boston, MA",
    "matsci": false,
@@ -2323,7 +2320,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South San Francisco, California, United States",
    "matsci": false,
@@ -2352,7 +2349,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South San Francisco, California, United States",
    "matsci": false,
@@ -2381,7 +2378,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South San Francisco, California, United States",
    "matsci": false,
@@ -2410,7 +2407,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South San Francisco, California, United States",
    "matsci": false,
@@ -2439,7 +2436,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "MatSE",
    "location": "South San Francisco, California, United States",
    "matsci": false,
@@ -2468,7 +2465,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Austin, Texas, United States; South San Francisco, California, United States",
    "matsci": false,
@@ -2497,7 +2494,7 @@
    "company": "Neuralink",
    "first_seen": "2026-11-25T05:02:05Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South San Francisco, California, United States",
    "matsci": false,
@@ -2756,7 +2753,7 @@
    "company": "Cadence",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-23T03:26:36Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Burlington, MA",
    "matsci": false,
@@ -2785,7 +2782,7 @@
    "company": "Cadence",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-23T03:26:36Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "SAN JOSE",
    "matsci": false,
@@ -2814,7 +2811,7 @@
    "company": "Cadence",
    "first_seen": "2026-11-20T05:41:01Z",
    "lane": "chip",
-   "last_seen": "2026-12-23T03:26:36Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "SAN JOSE",
    "matsci": false,
@@ -3261,7 +3258,7 @@
    "company": "Formlabs",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Somerville, MA",
    "matsci": false,
@@ -3318,7 +3315,7 @@
    "company": "Formlabs",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Somerville, MA",
    "matsci": false,
@@ -3347,7 +3344,7 @@
    "company": "Formlabs",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "Somerville, MA",
    "matsci": false,
@@ -3390,7 +3387,7 @@
    "company": "Formlabs",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Somerville, MA",
    "matsci": false,
@@ -5069,7 +5066,7 @@
    "company": "Texas Instruments",
    "first_seen": "2026-12-04T09:48:25Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Dallas, TX, United States; United States",
    "matsci": false,
@@ -5140,7 +5137,7 @@
    "company": "Texas Instruments",
    "first_seen": "2026-12-16T18:50:30Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South Portland, ME, United States; United States",
    "matsci": false,
@@ -5319,7 +5316,7 @@
    "company": "Texas Instruments",
    "first_seen": "2026-12-16T18:50:30Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "Lehi, UT, United States; United States",
    "matsci": true,
@@ -5348,7 +5345,7 @@
    "company": "Texas Instruments",
    "first_seen": "2026-12-16T18:50:30Z",
    "lane": "materials",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "Dallas, TX, United States; United States",
    "matsci": true,
@@ -5449,7 +5446,7 @@
    "company": "Texas Instruments",
    "first_seen": "2026-11-20T05:12:08Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Dallas, TX, United States; United States",
    "matsci": false,
@@ -6610,7 +6607,7 @@
    "company": "onsemi",
    "first_seen": "2026-11-20T05:12:08Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Nampa, ID, United States; United States",
    "matsci": false,
@@ -8241,7 +8238,7 @@
    "company": "Astranis",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Francisco",
    "matsci": false,
@@ -8270,7 +8267,7 @@
    "company": "Astranis",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Francisco",
    "matsci": false,
@@ -8299,7 +8296,7 @@
    "company": "Astranis",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Francisco",
    "matsci": false,
@@ -8342,7 +8339,7 @@
    "company": "Astranis",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Francisco",
    "matsci": false,
@@ -8597,7 +8594,7 @@
    "company": "Figure",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose, CA",
    "matsci": false,
@@ -8813,7 +8810,7 @@
    "company": "Muon Space",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose, CA",
    "matsci": false,
@@ -8856,7 +8853,7 @@
    "company": "Muon Space",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose, CA",
    "matsci": false,
@@ -8942,7 +8939,7 @@
    "company": "Planet",
    "first_seen": "2026-12-18T00:02:05Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Francisco, CA",
    "matsci": false,
@@ -8971,7 +8968,7 @@
    "company": "Planet",
    "first_seen": "2026-12-17T20:42:22Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "San Francisco, CA",
    "matsci": false,
@@ -9038,7 +9035,7 @@
    "company": "Rocket Lab",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Long Beach, CA",
    "matsci": false,
@@ -9069,7 +9066,7 @@
    "company": "Rocket Lab",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Pasadena, CA",
    "matsci": false,
@@ -9525,7 +9522,7 @@
    "company": "Etched",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose; United States",
    "matsci": false,
@@ -9557,7 +9554,7 @@
    "company": "Etched",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose; United States",
    "matsci": false,
@@ -9589,7 +9586,7 @@
    "company": "Etched",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose; United States",
    "matsci": false,
@@ -9621,7 +9618,7 @@
    "company": "Etched",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose; United States",
    "matsci": false,
@@ -9653,7 +9650,7 @@
    "company": "Etched",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Jose; United States",
    "matsci": false,
@@ -10154,7 +10151,7 @@
    "company": "Saronic",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Austin, TX; United States",
    "matsci": false,
@@ -10269,7 +10266,7 @@
    "company": "Skydio",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Mateo, California, United States; United States",
    "matsci": false,
@@ -10312,7 +10309,7 @@
    "company": "Skydio",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Mateo, California, United States; United States",
    "matsci": false,
@@ -10341,7 +10338,7 @@
    "company": "Skydio",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "San Mateo, California, United States; United States",
    "matsci": false,
@@ -11160,7 +11157,7 @@
    "company": "Hermeus",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Atlanta, GA; Atlanta, GA; Los Angeles, CA; US",
    "matsci": false,
@@ -11189,7 +11186,7 @@
    "company": "Hermeus",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Atlanta, GA; Atlanta, GA; US",
    "matsci": false,
@@ -11218,7 +11215,7 @@
    "company": "Hermeus",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Jacksonville, FL; Jacksonville, FL; US",
    "matsci": false,
@@ -11433,7 +11430,7 @@
    "company": "Zoox",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Foster City, CA; Foster City, CA; US",
    "matsci": false,
@@ -11462,7 +11459,7 @@
    "company": "Zoox",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Foster City, CA; Foster City, CA; US",
    "matsci": false,
@@ -11520,7 +11517,7 @@
    "company": "Zoox",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "Foster City, CA; Foster City, CA; US",
    "matsci": false,
@@ -12133,7 +12130,7 @@
    "company": "Lucid",
    "first_seen": "2026-11-20T03:33:24Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Newark, CA",
    "matsci": false,
@@ -12162,7 +12159,7 @@
    "company": "Lucid",
    "first_seen": "2026-11-20T03:33:24Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Newark, CA",
    "matsci": false,
@@ -13398,7 +13395,7 @@
    "company": "NVIDIA",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, CA, Santa Clara",
    "matsci": false,
@@ -13427,7 +13424,7 @@
    "company": "NVIDIA",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, CA, Santa Clara",
    "matsci": false,
@@ -13456,7 +13453,7 @@
    "company": "NVIDIA",
    "first_seen": "2026-11-20T05:12:08Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, CA, Santa Clara",
    "matsci": false,
@@ -13485,7 +13482,7 @@
    "company": "NVIDIA",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, CA, Santa Clara",
    "matsci": false,
@@ -13514,7 +13511,7 @@
    "company": "NVIDIA",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, CA, Santa Clara",
    "matsci": false,
@@ -13557,7 +13554,7 @@
    "company": "NVIDIA",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:04:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "US, TX, Austin",
    "matsci": false,
@@ -14560,7 +14557,7 @@
    "company": "SambaNova",
    "first_seen": "2026-11-25T23:46:48Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "matsci": false,
@@ -14589,7 +14586,7 @@
    "company": "SambaNova",
    "first_seen": "2026-11-25T23:46:48Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "matsci": false,
@@ -14618,7 +14615,7 @@
    "company": "SambaNova",
    "first_seen": "2026-11-25T23:46:48Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "matsci": false,
@@ -14647,7 +14644,7 @@
    "company": "SambaNova",
    "first_seen": "2026-11-25T23:46:48Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "matsci": false,
@@ -15922,7 +15919,7 @@
    "company": "Hudson River Trading",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "New York, NY, United States",
    "matsci": false,
@@ -16989,7 +16986,7 @@
    "company": "Zipline",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "Both",
    "location": "South San Francisco, California, USA",
    "matsci": false,
@@ -17032,7 +17029,7 @@
    "company": "Zipline",
    "first_seen": "2026-11-16T22:38:43Z",
    "lane": "chip",
-   "last_seen": "2026-12-27T16:09:00Z",
+   "last_seen": "2026-12-27T16:14:00Z",
    "lean": "ECE",
    "location": "South San Francisco, California, USA",
    "matsci": false,
@@ -17093,6 +17090,8 @@
   "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Mixed-Signal-Engineer-Intern_JR100361": "grad-only",
   "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Physical-Design-Engineer-Intern_JR100393": "no materials science",
   "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Verification-Engineer-Intern_JR100364": "grad-only",
+  "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Analog-Design-Engineer-Intern_R269549": "no materials science",
+  "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506": "grad-only",
   "https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007": "no materials science",
   "https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008": "grad-only",
   "https://boards.greenhouse.io/lightmatter/jobs/5473740008?gh_jid=5473740008": "no materials science",
